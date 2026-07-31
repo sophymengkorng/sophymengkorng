@@ -1,137 +1,353 @@
-"use client";
+<div align="center">
 
-import { useEffect, useState } from "react";
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:2563eb,100:22c55e&text=Sophy%20Mengkorng&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Management%20Information%20Systems%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=58&animation=fadeIn"
+  width="100%"
+  alt="Sophy Mengkorng Profile Banner"
+/>
 
-interface GitHubUser {
-  login: string;
-  name: string;
-  avatar_url: string;
-  bio: string;
-  html_url: string;
-  public_repos: number;
-  followers: number;
-  following: number;
-  location: string;
-  company: string;
-}
+<a href="mailto:sophymengkorng@gmail.com">
+  <img
+    src="https://img.shields.io/badge/Email-sophymengkorng%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+    alt="Email"
+  />
+</a>
 
-export default function GithubProfile() {
-  const username = "octocat"; // Change to your GitHub username
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <img
+    src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"
+    alt="GitHub"
+  />
+</a>
 
-  const [user, setUser] = useState<GitHubUser | null>(null);
-  const [loading, setLoading] = useState(true);
+<img
+  src="https://img.shields.io/badge/Location-Phnom%20Penh%2C%20Cambodia-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white"
+  alt="Location"
+/>
 
-  useEffect(() => {
-    fetch(`https://api.github.com/users/${username}`)
-      .then((res) => res.json())
-      .then((data) => {
-        setUser(data);
-        setLoading(false);
-      });
-  }, []);
+<br />
+<br />
 
-  if (loading) {
-    return (
-      <section className="flex justify-center py-20">
-        <div className="text-white text-xl animate-pulse">
-          Loading GitHub Profile...
-        </div>
-      </section>
-    );
-  }
+<img
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile+%F0%9F%91%8B;MIS+student+and+aspiring+software+developer;Building+clean%2C+useful%2C+and+reliable+systems;Always+learning+and+improving"
+  alt="Typing Introduction"
+/>
 
-  if (!user) return null;
+</div>
 
-  return (
-    <section className="bg-[#09090B] py-20 px-6">
-      <div className="max-w-5xl mx-auto">
+---
 
-        <h2 className="text-5xl font-bold text-center text-white mb-12">
-          GitHub Profile
-        </h2>
+## 👨‍💻 About Me
 
-        <div className="bg-zinc-900 rounded-3xl border border-zinc-800 p-10 shadow-2xl">
+I am a **Management Information Systems student at SETEC Institute** with a strong interest in programming, database design, and practical technology solutions.
 
-          <div className="flex flex-col md:flex-row items-center gap-8">
+I enjoy solving complex problems, building efficient systems, and transforming ideas into useful applications. My goal is to continuously improve my technical and professional skills and become a well-prepared IT professional who creates meaningful real-world impact.
 
-            <img
-              src={user.avatar_url}
-              alt={user.name}
-              className="w-40 h-40 rounded-full border-4 border-blue-500"
-            />
+- 🎓 Studying **Management Information Systems**
+- 💻 Interested in **software development, databases, and system design**
+- 🌱 Currently improving my **C#, C++, Python, and web development skills**
+- 🧠 Passionate about **clean code and thoughtful design**
+- 🤝 Open to **internships, collaborations, and learning opportunities**
+- 📍 Based in **Phnom Penh, Cambodia**
 
-            <div className="flex-1">
+---
 
-              <h3 className="text-4xl font-bold text-white">
-                {user.name}
-              </h3>
+## 🛠️ Skills and Technologies
 
-              <p className="text-zinc-400 mt-2">
-                @{user.login}
-              </p>
+### Programming Languages
 
-              <p className="mt-5 text-zinc-300 leading-8">
-                {user.bio}
-              </p>
+<p align="left">
+  <img
+    src="https://skillicons.dev/icons?i=cs,cpp,python"
+    alt="Programming Languages"
+  />
+</p>
 
-              <div className="grid grid-cols-3 gap-5 mt-8">
+### Web Development
 
-                <div className="bg-zinc-800 rounded-xl p-5 text-center">
-                  <h4 className="text-blue-400 text-3xl font-bold">
-                    {user.public_repos}
-                  </h4>
-                  <p className="text-zinc-400">
-                    Repositories
-                  </p>
-                </div>
+<p align="left">
+  <img
+    src="https://skillicons.dev/icons?i=html,css,bootstrap"
+    alt="Web Development Skills"
+  />
+</p>
 
-                <div className="bg-zinc-800 rounded-xl p-5 text-center">
-                  <h4 className="text-blue-400 text-3xl font-bold">
-                    {user.followers}
-                  </h4>
-                  <p className="text-zinc-400">
-                    Followers
-                  </p>
-                </div>
+### Databases and Development Tools
 
-                <div className="bg-zinc-800 rounded-xl p-5 text-center">
-                  <h4 className="text-blue-400 text-3xl font-bold">
-                    {user.following}
-                  </h4>
-                  <p className="text-zinc-400">
-                    Following
-                  </p>
-                </div>
+<p align="left">
+  <img
+    src="https://skillicons.dev/icons?i=mysql,git,github,vscode,figma"
+    alt="Databases and Development Tools"
+  />
+</p>
 
-              </div>
+### Microsoft Office
 
-              <div className="mt-8 flex flex-wrap gap-4">
+<p>
+  <img
+    src="https://img.shields.io/badge/Microsoft%20Word-2B579A?style=flat-square&logo=microsoftword&logoColor=white"
+    alt="Microsoft Word"
+  />
 
-                <span className="bg-zinc-800 px-4 py-2 rounded-full text-zinc-300">
-                  📍 {user.location || "Unknown"}
-                </span>
+  <img
+    src="https://img.shields.io/badge/Microsoft%20PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white"
+    alt="Microsoft PowerPoint"
+  />
 
-                <span className="bg-zinc-800 px-4 py-2 rounded-full text-zinc-300">
-                  💼 {user.company || "Freelancer"}
-                </span>
+  <img
+    src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"
+    alt="Microsoft Excel"
+  />
 
-              </div>
+  <img
+    src="https://img.shields.io/badge/Microsoft%20Access-A4373A?style=flat-square&logo=microsoftaccess&logoColor=white"
+    alt="Microsoft Access"
+  />
+</p>
 
-              <a
-                href={user.html_url}
-                target="_blank"
-                className="inline-block mt-8 bg-blue-600 hover:bg-blue-700 transition px-8 py-4 rounded-xl text-white font-semibold"
-              >
-                Visit GitHub →
-              </a>
+### Core Skills
 
-            </div>
+`Database Design` · `Network Fundamentals` · `Research` · `Problem Solving` · `Teamwork` · `Communication`
 
-          </div>
+---
 
-        </div>
+## 🚀 Featured Projects
 
-      </div>
-    </section>
-  );
-}
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🎓 Student Management System
+
+An automated student record management system designed to improve data storage, simplify information retrieval and modification, and maintain accurate student records.
+
+#### Main Features
+
+- Add new student records
+- Update student information
+- Search for student records
+- Delete student records
+- Store information using JSON
+- Improve data accuracy and efficiency
+
+#### Technologies
+
+`Python` `JSON` `Database Design`
+
+<br />
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME/student-management-system">
+  <img
+    src="https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white"
+    alt="View Student Management System"
+  />
+</a>
+
+  </td>
+
+  <td width="50%" valign="top">
+
+### 🏦 Bank Account Management System
+
+A console-based banking application that allows users to manage accounts and perform essential financial operations securely.
+
+#### Main Features
+
+- Create bank accounts
+- Deposit money
+- Withdraw money
+- Transfer money between accounts
+- Check account balances
+- Manage account information
+
+#### Technologies
+
+`C++` `OOP` `Classes` `Functions`
+
+<br />
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME/bank-account-management-system">
+  <img
+    src="https://img.shields.io/badge/View%20Project-22C55E?style=for-the-badge&logo=github&logoColor=white"
+    alt="View Bank Account Management System"
+  />
+</a>
+
+  </td>
+  </tr>
+</table>
+
+---
+
+## 🎓 Education
+
+### Bachelor of Management Information Systems
+
+**SETEC Institute**  
+📅 2025 – Present
+
+Relevant coursework:
+
+- Digital Design
+- C# Programming
+- HTML and CSS
+- Database Fundamentals
+- Network Fundamentals
+- Studio Photography
+- Information Technology Fundamentals
+
+<br />
+
+### Intensive English for Academic Purposes
+
+**Paññāsāstra University of Cambodia**  
+📅 2024 – 2025
+
+Main subjects:
+
+- Core English
+- Academic Writing
+- English Communication
+- Reading and Presentation Skills
+
+<br />
+
+### High School
+
+**Hun Sen Khcao High School**  
+📅 2021 – 2023
+
+Completed high school education with a strong academic foundation.
+
+<br />
+
+### Secondary School
+
+**Hun Sen Khcao Secondary School**  
+📅 2017 – 2020
+
+Completed secondary school education.
+
+---
+
+## 📚 Currently Learning
+
+- Object-oriented programming
+- Software architecture
+- Modern web development
+- Relational database design
+- SQL database management
+- Network fundamentals
+- Git and GitHub workflows
+- Problem-solving techniques
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img
+  height="165"
+  src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
+  alt="GitHub Statistics"
+/>
+
+<img
+  height="165"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent"
+  alt="Most Used Languages"
+/>
+
+<br />
+<br />
+
+<img
+  src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&theme=transparent"
+  alt="GitHub Contribution Streak"
+/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact&hide_border=true"
+  width="100%"
+  alt="GitHub Contribution Activity Graph"
+/>
+
+</div>
+
+---
+
+## 🌐 Languages
+
+| Language | Proficiency |
+|---|---|
+| Khmer | Native |
+| English | Developing professional proficiency |
+
+---
+
+## 🎯 Career Goals
+
+My goal is to become a skilled software and information systems professional who can design and develop reliable technology solutions.
+
+I am especially interested in:
+
+- Software development
+- Information systems
+- Database management
+- Web development
+- System analysis and design
+- Technology innovation
+
+---
+
+## 📬 Contact Me
+
+I am interested in internships, project collaborations, and opportunities to grow as a software and information systems professional.
+
+<p align="left">
+
+<a href="mailto:sophymengkorng@gmail.com">
+  <img
+    src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+    alt="Send Email"
+  />
+</a>
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <img
+    src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github&logoColor=white"
+    alt="GitHub Profile"
+  />
+</a>
+
+</p>
+
+📍 Phnom Penh, Cambodia  
+📧 sophymengkorng@gmail.com
+
+---
+
+<div align="center">
+
+### 💡 Keep learning, keep building, and turn ideas into impact.
+
+<img
+  src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=2563eb"
+  alt="Profile Views"
+/>
+
+<br />
+<br />
+
+© 2026 Sophy Mengkorng
+
+</div>
