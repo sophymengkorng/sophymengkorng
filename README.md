@@ -243,46 +243,7 @@ Completed secondary school education.
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img
-  height="165"
-  src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
-  alt="GitHub Statistics"
-/>
-
-<img
-  height="165"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent"
-  alt="Most Used Languages"
-/>
-
-<br />
-<br />
-
-<img
-  src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&theme=transparent"
-  alt="GitHub Contribution Streak"
-/>
-
-</div>
-
 ---
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact&hide_border=true"
-  width="100%"
-  alt="GitHub Contribution Activity Graph"
-/>
-
-</div>
-
 ---
 
 ## 🌐 Languages
