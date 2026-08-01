@@ -314,7 +314,7 @@ I am interested in internships, project collaborations, and opportunities to gro
 ### 💡 Keep learning, keep building, and turn ideas into impact.
 
 <img
-  src="https://github.com/sophymengkorng"
+  src="https://komarev.com/ghpvc/?username=sophymengkorng&label=Profile%20Views&color=blueviolet&style=for-the-badge"
   alt="Profile Views"
 />
 
