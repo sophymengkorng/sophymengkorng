@@ -3,7 +3,7 @@
 <img
   src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:2563eb,100:22c55e&text=Sophy%20Mengkorng&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Management%20Information%20Systems%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=58&animation=fadeIn"
   width="100%"
-  alt="Sophy Mengkorng Profile Banner"
+  alt="Sophy MengKorng Profile Banner"
 />
 
 <a href="mailto:sophymengkorng@gmail.com">
@@ -13,17 +13,19 @@
   />
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/sophymengkorng">
   <img
     src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"
     alt="GitHub"
   />
 </a>
 
+<a href="https://maps.app.goo.gl/Jq8WgkHYWDq8i1ms7">  
 <img
   src="https://img.shields.io/badge/Location-Phnom%20Penh%2C%20Cambodia-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white"
   alt="Location"
 />
+</a>
 
 <br />
 <br />
@@ -39,16 +41,16 @@
 
 ## 👨‍💻 About Me
 
-I am a **Management Information Systems student at SETEC Institute** with a strong interest in programming, database design, and practical technology solutions.
+I am a **Management Information Systems student at SETEC Institute** with a strong interest in Programming, Database design, And practical technology solutions.
 
-I enjoy solving complex problems, building efficient systems, and transforming ideas into useful applications. My goal is to continuously improve my technical and professional skills and become a well-prepared IT professional who creates meaningful real-world impact.
+I enjoy solving complex problems, Building efficient systems, And transforming ideas into useful applications. My goal is to continuously improve my technical and professional skills and become a well-prepared IT professional who creates meaningful real-world impact.
 
-- 🎓 Studying **Management Information Systems**
-- 💻 Interested in **software development, databases, and system design**
-- 🌱 Currently improving my **C#, C++, Python, and web development skills**
-- 🧠 Passionate about **clean code and thoughtful design**
-- 🤝 Open to **internships, collaborations, and learning opportunities**
-- 📍 Based in **Phnom Penh, Cambodia**
+- 🎓 Studying **Management Information Systems at Setec Institute**
+- 💻 Interested in **Software development, Databases, And system design**
+- 🌱 Currently improving my ** Coding skills, C#, C++, Python, Web development skills, **
+- 🧠 Passionate about **Clean code and thoughtful design**
+- 🤝 Open to **Internships, Collaborations, And learning opportunities**
+- 📍 Based in **Russey Keo, Phnom Penh, Cambodia**
 
 ---
 
@@ -58,7 +60,7 @@ I enjoy solving complex problems, building efficient systems, and transforming i
 
 <p align="left">
   <img
-    src="https://skillicons.dev/icons?i=cs,cpp,python"
+    src="https://skillicons.dev/icons?i=c,cpp,cs,python&theme=dark&perline=15"
     alt="Programming Languages"
   />
 </p>
@@ -67,7 +69,7 @@ I enjoy solving complex problems, building efficient systems, and transforming i
 
 <p align="left">
   <img
-    src="https://skillicons.dev/icons?i=html,css,bootstrap"
+    src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,vite,typescript,angular&theme=dark&perline=15"
     alt="Web Development Skills"
   />
 </p>
@@ -76,12 +78,31 @@ I enjoy solving complex problems, building efficient systems, and transforming i
 
 <p align="left">
   <img
-    src="https://skillicons.dev/icons?i=mysql,git,github,vscode,figma"
+    src="https://skillicons.dev/icons?i=mysql,git,github,gmail,notion,powershell,vscode,visualstudio&theme=dark&perline=15"
     alt="Databases and Development Tools"
   />
 </p>
 
-### Microsoft Office
+### Design Tools
+
+<p align="left">
+  <img
+    src="https://skillicons.dev/icons?i=illustrator,photoshop,premiere,xd,figma&theme=dark&perline=15"
+    alt="Design Tools"
+  />
+</p>
+
+
+
+
+### Social Media Communication 
+
+<p align="left">
+  <img
+    src="https://skillicons.dev/icons?i=discord,instagram,linkedin&theme=dark&perline=15"
+    alt="Social Media Communication"
+  />
+</p>
 
 <p>
   <img
@@ -107,7 +128,7 @@ I enjoy solving complex problems, building efficient systems, and transforming i
 
 ### Core Skills
 
-`Database Design` · `Network Fundamentals` · `Research` · `Problem Solving` · `Teamwork` · `Communication`
+`Database Design` · `Design` · `Research` · `Problem Solving` · `Teamwork` · `Communication`
 
 ---
 
@@ -117,29 +138,23 @@ I enjoy solving complex problems, building efficient systems, and transforming i
   <tr>
     <td width="50%" valign="top">
 
-### 🎓 Student Management System
+### Portfolio Website
 
-An automated student record management system designed to improve data storage, simplify information retrieval and modification, and maintain accurate student records.
+A responsive portfolio website showcasing my skills, projects, and experience in web development.
 
 #### Main Features
 
-- Add new student records
-- Update student information
-- Search for student records
-- Delete student records
-- Store information using JSON
-- Improve data accuracy and efficiency
-
-#### Technologies
-
-`Python` `JSON` `Database Design`
+- Display personal information and skills
+- Show case completed projects
+- Provide contact information
+- Include a resume or CV
 
 <br />
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/student-management-system">
+<a href="https://midterm-portfolio-sandy.vercel.app/">
   <img
     src="https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white"
-    alt="View Student Management System"
+    alt="View Portfolio Website"
   />
 </a>
 
@@ -147,29 +162,23 @@ An automated student record management system designed to improve data storage, 
 
   <td width="50%" valign="top">
 
-### 🏦 Bank Account Management System
+### Clone UI of Zando App
 
-A console-based banking application that allows users to manage accounts and perform essential financial operations securely.
+A clone of the Zando mobile app interface built with modern web technologies.
 
 #### Main Features
 
-- Create bank accounts
-- Deposit money
-- Withdraw money
-- Transfer money between accounts
-- Check account balances
-- Manage account information
-
-#### Technologies
-
-`C++` `OOP` `Classes` `Functions`
+- Replicate the user interface of the Zando app
+- Implement responsive design for different screen sizes 
+- Use modern web technologies for development
+- Showcase skills in front-end development 
 
 <br />
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/bank-account-management-system">
+<a href="https://www.figma.com/design/nTjKOh0kuNkaXyxKZHla5U/ZendoMobileApp?node-id=1-2&m=dev&t=35HZdwwZ0CNtP7VO-1">
   <img
     src="https://img.shields.io/badge/View%20Project-22C55E?style=for-the-badge&logo=github&logoColor=white"
-    alt="View Bank Account Management System"
+    alt="View Zando App Clone"
   />
 </a>
 
@@ -186,15 +195,17 @@ A console-based banking application that allows users to manage accounts and per
 **SETEC Institute**  
 📅 2025 – Present
 
-Relevant coursework:
+Relevant Curriculum:
 
 - Digital Design
 - C# Programming
-- HTML and CSS
+- HTML, CSS, and JavaScript
 - Database Fundamentals
 - Network Fundamentals
 - Studio Photography
 - Information Technology Fundamentals
+- Computer Accounting
+- Design Using Adobe Tools
 
 <br />
 
@@ -233,17 +244,18 @@ Completed secondary school education.
 ## 📚 Currently Learning
 
 - Object-oriented programming
-- Software architecture
-- Modern web development
-- Relational database design
-- SQL database management
+- Software Architecture
+- Software Design and Development
+- Modern Web development
+- Relational Database Design
+- SQL Database Management
 - Network fundamentals
 - Git and GitHub workflows
 - Problem-solving techniques
+- Data structures and algorithms  
 
 ---
 
----
 ---
 
 ## 🌐 Languages
@@ -283,7 +295,7 @@ I am interested in internships, project collaborations, and opportunities to gro
   />
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/sophymengkorng">
   <img
     src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github&logoColor=white"
     alt="GitHub Profile"
@@ -292,7 +304,7 @@ I am interested in internships, project collaborations, and opportunities to gro
 
 </p>
 
-📍 Phnom Penh, Cambodia  
+📍 Russey Keo, Phnom Penh, Cambodia  
 📧 sophymengkorng@gmail.com
 
 ---
@@ -302,7 +314,7 @@ I am interested in internships, project collaborations, and opportunities to gro
 ### 💡 Keep learning, keep building, and turn ideas into impact.
 
 <img
-  src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=2563eb"
+  src="https://github.com/sophymengkorng"
   alt="Profile Views"
 />
 
