@@ -47,7 +47,7 @@ I enjoy solving complex problems, Building efficient systems, And transforming i
 
 - 🎓 Studying **Management Information Systems at Setec Institute**
 - 💻 Interested in **Software development, Databases, And system design**
-- 🌱 Currently improving my ** Coding skills, C#, C++, Python, Web development skills, **
+- 🌱 Currently improving my **Coding skills, C#, C++, Python, Web development skills**
 - 🧠 Passionate about **Clean code and thoughtful design**
 - 🤝 Open to **Internships, Collaborations, And learning opportunities**
 - 📍 Based in **Russey Keo, Phnom Penh, Cambodia**
